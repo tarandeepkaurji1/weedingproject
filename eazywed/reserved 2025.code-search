@@ -1,0 +1,9 @@
+# Query: reserved 2025
+# ContextLines: 1
+
+1 result - 1 file
+
+eazywed\src\pages\common\Footer.jsx:
+  81          <div className="footer-bottom">
+  82:           EazyWed © All Rights Reserved 2026
+  83          </div>

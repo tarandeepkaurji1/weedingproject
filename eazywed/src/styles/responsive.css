@@ -1,0 +1,9 @@
+/* Responsive layout helpers for VendorDashboard and related pages */
+
+/* Add your responsive rules here when needed */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 0.95rem;
+  }
+}
